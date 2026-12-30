@@ -2,12 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg?logo=python&logoColor=white)
 ![GUI](https://img.shields.io/badge/GUI-Tkinter-green.svg)
-![Dependencies](https://img.shields.io/badge/Dependencies-None-brightgreen.svg)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
-
 Una aplicación interactiva de escritorio desarrollada en **Python** con **Tkinter** para visualizar, comprender y experimentar paso a paso con la estructura de datos espacial **Bisector Tree (BST)** y sus consultas por rango.
-
-> *Ideal para estudiantes, docentes y entusiastas de los algoritmos geométricos y las estructuras de datos métricas.*
 
 ---
 
